@@ -1,61 +1,100 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAGLA gbodja kodjo Portfolio</title>
-    <meta name="description" content="Portfolio FAGLA gbodja kodjo : designer, entrepreneur et développeur web." />
-    <link rel="stylesheet" href="css/style.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <title>Mon deuxième portfolio — FAGLA Gbodja Kodjo</title>
 </head>
 <body>
-  <!--header design-->
+
     <header class="site-header">
-    <a class="brand" href="index.html">FAGLA gbodja kodjo</a>
-    <nav class="site-nav" aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html" class="active">Accueil</a></li>
-        <li><a href="about.html">À propos</a></li>
-        <li><a href="skills.html">Compétences</a></li>
-        <li><a href="projects.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-         <li><a href="cv.html">cv téléchargeable</a></li>
-      </ul>
-    </nav>
-  </header>
+        <div class="container header-inner">
+            <div class="brand">FAGLA<span>G.</span></div>
+            <button id="nav-toggle" class="nav-toggle" aria-label="ouvrir le menu">
+                <i class='bx bx-menu'></i>
+            </button>
+            <nav class="nav" id="site-nav">
+                <a href="#home">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#skills">Compétences</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+                <a class="btn" href="C:\Users\Dell\Desktop\mon deuxieme portfolio\cv fagla.docx" download>Télécharger CV</a>
+            </nav>
+        </div>
+    </header>
 
-  <main class="hero">
-    <section class="hero-content">
-      <h1>géographe, entrepreneur et développeur web</h1>
-      <p>Je crée des sites  web  qui inspirent confiance et impact.</p>
-      <a class="btn" href="projects.html">Voir mes projets</a>
-      <a class="btn btn-secondary" href="contact.html">Me contacter</a>
-    </section>
-    <figure class="hero-figure">
-      <img srcc.png alt="image.png" />
-      <figcaption>Basé à Lomé, Togo — Portfolio D-CLIC OIF</figcaption>
-    </figure>
-  </main>
-  <section class="highlights">
-    <article>
-      <h2>Ce que je fais</h2>
-      <ul>
-        <li>Branding & identité (géographe ;entrepreneur)</li>
-        <li>Sites web modernes (HTML, CSS, JS)</li>
-        <li>Storytelling & art oratoire</li>
-      </ul>
-    </article>
-    <article>
-      <h2>Valeurs</h2>
-      <p>Solidarité, développement, authenticité — chaque projet raconte une vérité et crée des opportunités.</p>
-    </article>
-  </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Bonjour — je suis FAGLA Gbodja Kodjo</h1>
+                    <p class="lead">Développeur web & géographe. Je crée des sites et applications accessibles et responsives.</p>
+                    <p>Licence en géographie (Université de Lomé). Formation en maintenance réseaux (CITIA-TOGO) et actuellement en développement Web et Mobile (CUBE).</p>
+                    <a class="btn" href="#projects">Voir mes projets</a>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/img/WhatsApp Image 2025-12-27 at 04.56.19.jpeg" alt="Photo de FAGLA" loading="lazy">
+                </div>
+            </div>
+        </section>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> FAGLA gbodja kodjo — Tous droits réservés.</p>
-    <p>Formé avec le programme D-CLIC — OIF.</p>
-  </footer>
+        <section id="about" class="about container">
+            <h2>À propos</h2>
+            <p>Je suis développeur et géographe, motivé par la création d'outils numériques pour résoudre des problèmes concrets. J'apprends continuellement et j'aime travailler sur des projets full-stack.</p>
+        </section>
 
-  <script src="js/script.js"></script>
-    
+        <section id="skills" class="skills container">
+            <h2>Compétences</h2>
+            <ul class="skills-list">
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>Maintenance réseaux & vidéosurveillance</li>
+                <li>Responsive design</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="projects container">
+            <h2>Projets</h2>
+            <div class="projects-grid">
+                <article class="project">
+                    <img src="assets/doc/rst.jpg" alt="Projet restaurant" loading="lazy">
+                    <h3>Site pour restaurants</h3>
+                    <p>Plateforme de mise en relation entre restaurants et clients.</p>
+                </article>
+                <article class="project">
+                    <img src="assets/img/Sans titre.jpg" alt="Exemple web" loading="lazy">
+                    <h3>Site vitrine</h3>
+                    <p>Développement web et mobile — prototype responsive.</p>
+                </article>
+                <article class="project">
+                    <img src="assets/img/9145e330-e724-448f-b907-3dea374a8446.jpg" alt="Compétences" loading="lazy">
+                    <h3>Stack technique</h3>
+                    <p>HTML, CSS, JavaScript — projets personnels et exercices.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Contact</h2>
+            <p>Vous pouvez me contacter via les réseaux ci-dessous ou m'envoyer un e-mail.</p>
+            <div class="socials">
+                <a href="#"><i class='bx bxl-github'></i> GitHub</a>
+                <a href="#"><i class='bx bxl-linkedin-square'></i> LinkedIn</a>
+                <a href="#"><i class='bx bxl-facebook-circle'></i> Facebook</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© 2026 FAGLA Gbodja Kodjo — Tous droits réservés</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

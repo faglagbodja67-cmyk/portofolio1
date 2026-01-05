@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&display=swap');
+:root{
+  --bg: #f7f7f7;
+  --accent: #2b7be4;
+  --muted: #6b6b6b;
+  --container: 1100px;
+}
+*{box-sizing: border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Josefin Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,#a5cdf4 0%, #ed9696 100%);
+  color:#222;
+}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:transparent;padding:18px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:1.2rem}
+.brand span{color:var(--accent);margin-left:6px}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:6px}
+.nav a.btn{background:var(--accent);color:#fff}
+.nav a:hover{background:rgba(43,123,228,0.08)}
+.nav-toggle{display:none;background:none;border:0;font-size:1.4rem}
+
+/* Hero */
+.hero{padding:40px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 380px;gap:30px;align-items:center}
+.hero-text h1{font-size:2rem;margin:0 0 12px}
+.lead{color:var(--muted);margin-bottom:12px}
+.hero-image img{width:100%;height:auto;border-radius:12px;display:block}
+
+/* Sections */
+section{padding:40px 0}
+h2{margin:0 0 12px}
+.skills-list{list-style:none;padding:0;display:flex;gap:12px;flex-wrap:wrap}
+.skills-list li{background:#fff;padding:10px 14px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.project h3{margin:8px 0 4px}
+
+.contact .socials{display:flex;gap:12px}
+.socials a{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;background:#fff;border-radius:8px;text-decoration:none;color:inherit}
+
+.site-footer{background:#f2f4f6;padding:18px 0;text-align:center}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav{position:fixed;right:0;top:0;bottom:0;width:220px;background:#fff;flex-direction:column;padding:60px 16px;transform:translateX(110%);transition:transform .25s}
+  .nav.open{transform:translateX(0)}
+  .nav-toggle{display:block}
+  .projects-grid{grid-template-columns:1fr}
+}
+
+
